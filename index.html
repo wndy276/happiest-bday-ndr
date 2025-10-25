@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Sayang! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="intro-page" class="page active">
+            <h1>hi, ndr...</h1>
+            <p>Today is your special day. Click the button below!</p>
+            <button onclick="showPage('message-page')">Buka Kejutan 🎁</button>
+        </div>
+
+        <div id="message-page" class="page">
+            <h1 class="fade-in-text">Happy Birthday, Cintaku! 🥳</h1>
+            <p class="fade-in-text-2">
+                Di usia yang baru ini, aku cuma mau bilang...<br>
+                **Kamu itu *super cool* dan *effort*-mu selalu bikin aku bangga.**
+            </p>
+            <p class="fade-in-text-3">
+                Semoga semua *goals* kamu tercapai, rezeki lancar, dan selalu sehat biar kita bisa terus *hangout* berdua.
+            </p>
+            <img src="foto-kamu-dan-dia.jpg" alt="Foto Kenangan" class="foto-spesial">
+            <button onclick="showPage('ending-page')">Lihat Doa Terakhirku ❤️</button>
+        </div>
+
+        <div id="ending-page" class="page">
+            <h1 class="ending-title">Aku Sayang Kamu. Banget.</h1>
+            <p class="ending-message">
+                *Thank you for being my everything. May you be given a long life, my love.*<br><br>
+                **— Dari Pacarmu yang Paling *Supportive* 😉**
+            </p>
+            <div id="confetti"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

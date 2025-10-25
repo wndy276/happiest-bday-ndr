@@ -1,0 +1,78 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f06, #4a148c);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    max-width: 90%;
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.page {
+    display: none;
+    padding: 20px;
+}
+
+.page.active {
+    display: block;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+button {
+    background-color: #ffcc00; 
+    color: #4a148c;
+    border: none;
+    padding: 10px 25px;
+    margin-top: 30px;
+    border-radius: 50px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.foto-spesial {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.fade-in-text { animation: fadeIn 2s forwards; opacity: 0; }
+.fade-in-text-2 { animation: fadeIn 2s forwards 0.5s; opacity: 0; }
+.fade-in-text-3 { animation: fadeIn 2s forwards 1s; opacity: 0; }
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+.ending-title { color: #ffcc00; }
+.ending-message { font-style: italic; }
